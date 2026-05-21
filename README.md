@@ -182,6 +182,14 @@ javac -cp ".;mysql-connector-j-9.7.0.jar" *.java; java -cp ".;mysql-connector-j-
 - **java.sql**: For database operations (built-in)
 - **MySQL Connector/J 9.7.0**: For MySQL connectivity (included)
 
+## Screen shots
+<img width="777" height="569" alt="Screenshot 2026-05-17 102758" src="https://github.com/user-attachments/assets/260fe79b-e8d1-46ec-bb7c-7535a07007e0" />
+<img width="663" height="510" alt="Screenshot 2026-05-17 102748" src="https://github.com/user-attachments/assets/54eea8f6-bc76-4e76-88f4-2f13da1f46f6" />
+<img width="564" height="430" alt="Screenshot 2026-05-17 102740" src="https://github.com/user-attachments/assets/29e8cbfd-d31f-4b8d-878b-36f6dad8c3cd" />
+<img width="597" height="418" alt="Screenshot 2026-05-17 102257" src="https://github.com/user-attachments/assets/85dac57a-9908-46ab-85ff-7946b75a1bde" />
+<img width="490" height="428" alt="Screenshot 2026-05-17 102239" src="https://github.com/user-attachments/assets/275cc9a3-56a6-439a-8e46-e3119cd21f2c" />
+
+
 ## License
 
 This project is open source.
